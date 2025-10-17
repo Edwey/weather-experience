@@ -1,0 +1,42 @@
+// Random interesting cities from around the world
+export const RANDOM_CITIES = [
+  { name: 'Tokyo', lat: 35.6762, lon: 139.6503, country: 'JP', emoji: '🗼' },
+  { name: 'Paris', lat: 48.8566, lon: 2.3522, country: 'FR', emoji: '🗼' },
+  { name: 'New York', lat: 40.7128, lon: -74.0060, country: 'US', emoji: '🗽' },
+  { name: 'London', lat: 51.5074, lon: -0.1278, country: 'GB', emoji: '🏰' },
+  { name: 'Dubai', lat: 25.2048, lon: 55.2708, country: 'AE', emoji: '🏙️' },
+  { name: 'Sydney', lat: -33.8688, lon: 151.2093, country: 'AU', emoji: '🏖️' },
+  { name: 'Rome', lat: 41.9028, lon: 12.4964, country: 'IT', emoji: '🏛️' },
+  { name: 'Barcelona', lat: 41.3851, lon: 2.1734, country: 'ES', emoji: '🏖️' },
+  { name: 'Bangkok', lat: 13.7563, lon: 100.5018, country: 'TH', emoji: '🛕' },
+  { name: 'Singapore', lat: 1.3521, lon: 103.8198, country: 'SG', emoji: '🦁' },
+  { name: 'Istanbul', lat: 41.0082, lon: 28.9784, country: 'TR', emoji: '🕌' },
+  { name: 'Rio de Janeiro', lat: -22.9068, lon: -43.1729, country: 'BR', emoji: '🏖️' },
+  { name: 'Amsterdam', lat: 52.3676, lon: 4.9041, country: 'NL', emoji: '🚲' },
+  { name: 'Reykjavik', lat: 64.1466, lon: -21.9426, country: 'IS', emoji: '🌋' },
+  { name: 'Cape Town', lat: -33.9249, lon: 18.4241, country: 'ZA', emoji: '🦒' },
+  { name: 'Mumbai', lat: 19.0760, lon: 72.8777, country: 'IN', emoji: '🕉️' },
+  { name: 'Moscow', lat: 55.7558, lon: 37.6173, country: 'RU', emoji: '🏛️' },
+  { name: 'Seoul', lat: 37.5665, lon: 126.9780, country: 'KR', emoji: '🏯' },
+  { name: 'Mexico City', lat: 19.4326, lon: -99.1332, country: 'MX', emoji: '🌮' },
+  { name: 'Cairo', lat: 30.0444, lon: 31.2357, country: 'EG', emoji: '🐪' },
+  { name: 'Athens', lat: 37.9838, lon: 23.7275, country: 'GR', emoji: '🏛️' },
+  { name: 'Prague', lat: 50.0755, lon: 14.4378, country: 'CZ', emoji: '🏰' },
+  { name: 'Lisbon', lat: 38.7223, lon: -9.1393, country: 'PT', emoji: '🌉' },
+  { name: 'Vienna', lat: 48.2082, lon: 16.3738, country: 'AT', emoji: '🎻' },
+  { name: 'Stockholm', lat: 59.3293, lon: 18.0686, country: 'SE', emoji: '🏰' },
+  { name: 'Copenhagen', lat: 55.6761, lon: 12.5683, country: 'DK', emoji: '🚲' },
+  { name: 'Oslo', lat: 59.9139, lon: 10.7522, country: 'NO', emoji: '🏔️' },
+  { name: 'Helsinki', lat: 60.1699, lon: 24.9384, country: 'FI', emoji: '🎅' },
+  { name: 'Buenos Aires', lat: -34.6037, lon: -58.3816, country: 'AR', emoji: '💃' },
+  { name: 'Lima', lat: -12.0464, lon: -77.0428, country: 'PE', emoji: '🦙' },
+  { name: 'Marrakech', lat: 31.6295, lon: -7.9811, country: 'MA', emoji: '🕌' },
+  { name: 'Kyoto', lat: 35.0116, lon: 135.7681, country: 'JP', emoji: '⛩️' },
+  { name: 'Bali', lat: -8.3405, lon: 115.0920, country: 'ID', emoji: '🏝️' },
+  { name: 'Santorini', lat: 36.3932, lon: 25.4615, country: 'GR', emoji: '🏖️' },
+  { name: 'Maldives', lat: 3.2028, lon: 73.2207, country: 'MV', emoji: '🏝️' },
+]
+
+export function getRandomCity() {
+  return RANDOM_CITIES[Math.floor(Math.random() * RANDOM_CITIES.length)]
+}
